@@ -1,0 +1,88 @@
+body {
+    background-color: #80ced6;
+    font-family: sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+.btn-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 60px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border: 3px solid #2c3e50; 
+}
+
+#btn-mau {
+    background-color: #618685;
+    color: white;
+}
+
+#btn-engga {
+    background-color: #eca1a6;
+    color: yellow;
+    right: 30px;
+}
+.hidden {
+    display: none !important;
+}
+.content-box {
+    background-color: #fefbd8;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(91, 0, 0, 0.1);
+    max-width: 400px;
+    margin-top: 20px;
+}
+.icon-surat {
+    font-size: 70px;
+    margin-bottom: 15px;
+    display: block;
+
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+
+body{
+    font-family: 'Nunito', sans-serif;
+}
+button {
+    font-family: 'Dancing Script', cursive;
+}
+p {
+    font-family: 'Nunito', sans-serif;
+}
+button#btn-selanjutnya {
+    font-family: 'Dancing Script', cursive;
+    background-color: #618685;
+    color: white;
+}
+
+button#btn-kembali {
+    font-family: 'Dancing Script', cursive;
+    background-color: #eca1a6;
+    color: yellow;
+}
